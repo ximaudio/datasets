@@ -23,23 +23,23 @@ the set in your paper. Students and researchers at a university or a non-profit 
 **[ximaudio.com/research-award](https://ximaudio.com/research-award?ref=github)**. The award is for this one set. The rest
 of the catalogue is licensed, and research licences are paid.
 
-## The sets, measured 2026-11-13
+## The sets, measured 2026-12-14
 
 | Set | Size | Files | Hours of audio | |
 |---|---:|---:|---:|---|
-| **Stems** | 4,408 stems packs | 117,622 | 9,669.2 | [page](https://ximaudio.com/data/stems?ref=github) · [card](https://huggingface.co/datasets/ximaudio/stems) |
-| **Paired production sets** | 3,637 songs | 137,485 | 7,790.2 | [page](https://ximaudio.com/data/paired-sets?ref=github) · [card](https://huggingface.co/datasets/ximaudio/paired-sets) |
+| **Stems** | 4,695 stems packs | 127,125 | 10,431.9 | [page](https://ximaudio.com/data/stems?ref=github) · [card](https://huggingface.co/datasets/ximaudio/stems) |
+| **Paired production sets** | 3,916 songs | 151,926 | 8,571.5 | [page](https://ximaudio.com/data/paired-sets?ref=github) · [card](https://huggingface.co/datasets/ximaudio/paired-sets) |
 | **Vocal and instrumental pairs** | 2,006 pairs | 4,012 | 221.5 | [page](https://ximaudio.com/data/acapella-instrumental-pairs?ref=github) · [card](https://huggingface.co/datasets/ximaudio/acapella-instrumental-pairs) |
-| **DAW sessions** | 9,463 sessions |  | 691.2 | [page](https://ximaudio.com/data/daw-sessions?ref=github) · [card](https://huggingface.co/datasets/ximaudio/daw-sessions) |
-| **Tutorial sessions** | 378 episodes |  | 224.2 | [page](https://ximaudio.com/data/tutorial-sessions?ref=github) · [card](https://huggingface.co/datasets/ximaudio/tutorial-sessions) |
-| **MIDI files** | 1,633 packs | 289,034 |  | [page](https://ximaudio.com/data/midi?ref=github) · [card](https://huggingface.co/datasets/ximaudio/midi) |
-| **Synth presets** | 445 packs | 167,387 |  | [page](https://ximaudio.com/data/presets?ref=github) · [card](https://huggingface.co/datasets/ximaudio/presets) |
-| **Loops and one-shots** | 1,695 packs | 458,371 |  | [page](https://ximaudio.com/data/loops-one-shots?ref=github) · [card](https://huggingface.co/datasets/ximaudio/loops-one-shots) |
+| **DAW sessions** | 9,517 sessions |  | 695 | [page](https://ximaudio.com/data/daw-sessions?ref=github) · [card](https://huggingface.co/datasets/ximaudio/daw-sessions) |
+| **Tutorial sessions** | 393 episodes |  | 231.4 | [page](https://ximaudio.com/data/tutorial-sessions?ref=github) · [card](https://huggingface.co/datasets/ximaudio/tutorial-sessions) |
+| **MIDI files** | 1,655 packs | 292,715 |  | [page](https://ximaudio.com/data/midi?ref=github) · [card](https://huggingface.co/datasets/ximaudio/midi) |
+| **Synth presets** | 454 packs | 167,704 |  | [page](https://ximaudio.com/data/presets?ref=github) · [card](https://huggingface.co/datasets/ximaudio/presets) |
+| **Loops and one-shots** | 1,708 packs | 463,201 |  | [page](https://ximaudio.com/data/loops-one-shots?ref=github) · [card](https://huggingface.co/datasets/ximaudio/loops-one-shots) |
 | **Instrumentals** | 3,351 tracks |  | 184.3 | [page](https://ximaudio.com/data/instrumentals?ref=github) · [card](https://huggingface.co/datasets/ximaudio/instrumentals) |
-| **Stock music** | 1,927 tracks |  | 81.4 | [page](https://ximaudio.com/data/stock-music?ref=github) · [card](https://huggingface.co/datasets/ximaudio/stock-music) |
-| **Marketplace data** | 54,446 rows |  |  | [page](https://ximaudio.com/data/marketplace-data?ref=github) · [card](https://huggingface.co/datasets/ximaudio/marketplace-data) |
+| **Stock music** | 1,930 tracks |  | 81.8 | [page](https://ximaudio.com/data/stock-music?ref=github) · [card](https://huggingface.co/datasets/ximaudio/stock-music) |
+| **Marketplace data** | 54,710 rows |  |  | [page](https://ximaudio.com/data/marketplace-data?ref=github) · [card](https://huggingface.co/datasets/ximaudio/marketplace-data) |
 
-Stems, by DAW: Logic 2,258, Ableton 1,485, Fl studio 117, Cubase 14, FL Studio 6. Median 24 lanes per song; eight songs in ten have
+Stems, by DAW: Logic 2,304, Ableton 1,670, Fl studio 168, Cubase 14, FL Studio 7. Median 24 lanes per song; eight songs in ten have
 between 12 and 45. Each lane carries one of 53 instrument labels in the manifest.
 
 ## How the stems are made
@@ -114,7 +114,7 @@ folder where the session had notes, and `manifest.csv` with a creator-level trai
   year = {2026},
   url = {https://ximaudio.com},
   doi = {10.5281/zenodo.23883162},
-  note = {Catalogue measured 2026-11-13; audio licensed on request}
+  note = {Catalogue measured 2026-12-14; audio licensed on request}
 }
 ```
 
